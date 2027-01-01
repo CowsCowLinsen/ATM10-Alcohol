@@ -1,0 +1,561 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "alcohol"
+	group: "345801DAE9BD6E39"
+	icon: { id: "alcohol_industry:vodka" }
+	id: "6C8FC1D940D0A6E5"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "alcohol_industry:vodka" }
+			id: "2293F3CACE41A2DE"
+			rewards: [
+				{ count: 16, id: "599B996B08F857D6", item: { count: 1, id: "minecraft:glass" }, type: "item" }
+				{ count: 16, id: "27BD290B3C56D4F6", item: { count: 1, id: "minecraft:sugar" }, type: "item" }
+				{ id: "0A78D27D020A8EA2", type: "xp", xp: 20 }
+			]
+			shape: "gear"
+			size: 2.5d
+			tasks: [{ id: "3A6B1C306C59401A", type: "checkmark" }]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2293F3CACE41A2DE"]
+			id: "05E5AA6F50C54E95"
+			rewards: [
+				{ id: "10ED9EC039A105E7", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "5BC78E66DE21D3E5", item: { count: 1, id: "alcohol_industry:glass_tube" }, type: "item" }]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2293F3CACE41A2DE"]
+			id: "526326E348C9FF13"
+			rewards: [
+				{ id: "7E8B60C3BAB119D8", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "44C736A897D34E8B", item: { count: 1, id: "alcohol_industry:temperature_controller" }, type: "item" }]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["05E5AA6F50C54E95" "526326E348C9FF13"]
+			id: "1E42FF638362C2E5"
+			rewards: [
+				{ count: 8, id: "4A5FC7B7CEFDE72E", item: { count: 1, id: "create:fluid_pipe" }, type: "item" }
+				{ count: 1, id: "43C2BE39D6153AE4", item: { count: 1, id: "create:mechanical_pump" }, type: "item" }
+				{ id: "2A37029571A0ECBE", type: "xp", xp: 20 }
+			]
+			shape: "gear"
+			size: 1.75d
+			tasks: [{ id: "389A82580F025E36", item: { count: 1, id: "alcohol_industry:alcohol_boiler" }, type: "item" }]
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1E42FF638362C2E5"]
+			id: "68225F3E145F7AC3"
+			rewards: [
+				{ count: 16, id: "482CE1441D7856BF", item: { count: 1, id: "minecraft:sweet_berries" }, type: "item" }
+				{ count: 32, id: "5FC04B86B7513F5F", item: { count: 1, id: "minecraft:sugar" }, type: "item" }
+				{ id: "3A43B70632B71AF7", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "0ADA232558E64B48", item: { count: 1, id: "alcohol_industry:alcohol_base_bucket" }, type: "item" }]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["68225F3E145F7AC3"]
+			id: "35F5E789A760099A"
+			rewards: [
+				{ count: 16, id: "1E50A97D4D4F919E", item: { count: 1, id: "minecraft:potato" }, type: "item" }
+				{ id: "0620B971F025B67E", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "759BEFD1B3DC7D82", item: { count: 1, id: "alcohol_industry:vodka" }, type: "item" }]
+			x: 8.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["68225F3E145F7AC3"]
+			id: "53E6DFDFD2DE94FB"
+			rewards: [
+				{ count: 16, id: "325E4EC60D5D8B23", item: { count: 1, id: "minecraft:wheat" }, type: "item" }
+				{ id: "04F035A2454D23F9", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "0E20D3F5BDBCDF3A", item: { count: 1, id: "alcohol_industry:whiskey" }, type: "item" }]
+			x: 8.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["68225F3E145F7AC3"]
+			id: "0F40761CC747261C"
+			rewards: [
+				{ count: 16, id: "0EF8A5319B71F860", item: { count: 1, id: "minecraft:sugar_cane" }, type: "item" }
+				{ id: "4ED906ED47CC79FB", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "58300841A2F22A25", item: { count: 1, id: "alcohol_industry:rum" }, type: "item" }]
+			x: 8.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["68225F3E145F7AC3"]
+			id: "0D8B2D45249DD105"
+			rewards: [
+				{ count: 16, id: "496DE153F690BF50", item: { count: 1, id: "minecraft:sugar_cane" }, type: "item" }
+				{ id: "4A4AE29FF11FAA1C", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "7EF00E849D80606C", item: { count: 1, id: "alcohol_industry:tequila" }, type: "item" }]
+			x: 8.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["68225F3E145F7AC3"]
+			id: "0CD68CD10943096D"
+			rewards: [
+				{ count: 8, id: "7EF7898073657B01", item: { count: 1, id: "minecraft:bread" }, type: "item" }
+				{ id: "4D55CFBBCC4DF8BF", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "548C0D4DC7C9AE0D", item: { count: 1, id: "alcohol_industry:beer" }, type: "item" }]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2293F3CACE41A2DE"]
+			id: "6A3F00A51319403F"
+			rewards: [
+				{ count: 16, id: "21D2FCEFC422DFE5", item: { count: 1, id: "minecraft:apple" }, type: "item" }
+				{ id: "1B23EF9E971D4233", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "55F649DA1D3FE4F8", item: { count: 1, id: "alcohol_industry:juice_press" }, type: "item" }]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6A3F00A51319403F"]
+			id: "1B9B8D161DA998E5"
+			rewards: [
+				{ id: "6B2983D74075CCB8", type: "xp", xp: 20 }
+			]
+			shape: "gear"
+			size: 1.75d
+			tasks: [{ id: "606D766586667CE9", item: { count: 1, id: "alcohol_industry:fermentation_barrel" }, type: "item" }]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1B9B8D161DA998E5"]
+			id: "07911B3ECE68F7AE"
+			rewards: [
+				{ id: "13AA8A95BE3613F4", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "36AE4B0D75D9F100", item: { count: 1, id: "alcohol_industry:fermented_apple_juice_bucket" }, type: "item" }]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["07911B3ECE68F7AE"]
+			id: "013BCB51A7579D23"
+			rewards: [
+				{ id: "75BCAD5C3291F765", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "0B9AE2F214F87E04", item: { count: 1, id: "alcohol_industry:apple_wine" }, type: "item" }]
+			x: 8.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["07911B3ECE68F7AE" "1E42FF638362C2E5"]
+			id: "6D5CE42E38740D2B"
+			rewards: [
+				{ id: "12DC2D2A857229A1", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "28993EE63B9CFFE0", item: { count: 1, id: "alcohol_industry:cider" }, type: "item" }]
+			x: 8.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2293F3CACE41A2DE"]
+			icon: { id: "create_winery:red_grapes" }
+			id: "1B807A3815022F88"
+			rewards: [
+				{ count: 16, id: "306838FE900A5CB0", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
+				{ id: "590BB02A96DD3BC2", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "3F00B169901EA8F5", item: { components: { "ftbfiltersystem:filter": "or(item(create_winery:red_grapes)item(create_winery:white_grapes))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1B807A3815022F88"]
+			icon: { id: "create_winery:red_grape_pomace" }
+			id: "26FACC37AEA57FBC"
+			rewards: [
+				{ id: "6B128CE9BCE950CE", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "12B75E8EC96F6A7C", item: { components: { "ftbfiltersystem:filter": "item_tag(create_winery:grape_pomaces)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["26FACC37AEA57FBC"]
+			id: "5378CEF150EF561F"
+			rewards: [
+				{ id: "0374F99A968B2CAE", type: "xp", xp: 20 }
+			]
+			shape: "gear"
+			size: 1.75d
+			tasks: [{ id: "28E415C36DCF83BC", item: { count: 1, id: "create_winery:wine_cellar" }, type: "item" }]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5378CEF150EF561F"]
+			icon: { id: "create_winery:merlot" }
+			id: "6201C8A0CE28FF3F"
+			rewards: [
+				{ id: "15776137D1608F55", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "2DEA0A02D8B155B8", item: { components: { "ftbfiltersystem:filter": "item_tag(create_winery:red_wines)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5378CEF150EF561F"]
+			icon: { id: "create_winery:chardonnay" }
+			id: "738F8BF1AE92A3FC"
+			rewards: [
+				{ id: "0E9422E14CDB4049", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "74971968C2818366", item: { components: { "ftbfiltersystem:filter": "item_tag(create_winery:white_wines)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6201C8A0CE28FF3F" "738F8BF1AE92A3FC"]
+			id: "4A50366B97D5F4CE"
+			rewards: [
+				{ id: "50BABE1F2148A060", type: "xp", xp: 50 }
+			]
+			size: 1.25d
+			tasks: [{ id: "7AB4E6614E2DE50E", item: { count: 1, id: "create_winery:rose" }, type: "item" }]
+			x: 8.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["35F5E789A760099A"]
+			id: "4129F44D5B950212"
+			rewards: [
+				{ id: "2C3FC567D4F05A54", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{ id: "772E3A40DC8514C7", item: { count: 1, id: "create:precision_mechanism" }, type: "item" }]
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0F40761CC747261C"]
+			id: "2B5D3F323E6E3204"
+			rewards: [
+				{ id: "7CA0B6A172D0DB8D", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{ id: "30EDCF845C8FC066", item: { count: 1, id: "create:sturdy_sheet" }, type: "item" }]
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1E42FF638362C2E5" "68225F3E145F7AC3"]
+			id: "241BCA8408933FE0"
+			rewards: [
+				{ id: "5A56C2F018333CDF", type: "xp", xp: 75 }
+			]
+			size: 1.5d
+			tasks: [{ id: "5DF2E0A4813FF3C5", item: { count: 1, id: "immersiveengineering:ethanol_bucket" }, type: "item" }]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["241BCA8408933FE0"]
+			id: "2AD030F1000DBFE7"
+			rewards: [
+				{ id: "30AA6E4AAE1B8F89", type: "xp", xp: 75 }
+			]
+			size: 1.25d
+			tasks: [{ id: "4C57EE11FAF6F501", item: { count: 1, id: "createaddition:straw" }, type: "item" }]
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4129F44D5B950212" "2B5D3F323E6E3204" "2AD030F1000DBFE7" "4A50366B97D5F4CE" "013BCB51A7579D23" "6D5CE42E38740D2B" "53E6DFDFD2DE94FB" "0D8B2D45249DD105" "0CD68CD10943096D"]
+			icon: { id: "alcohol_industry:whiskey" }
+			id: "18F8BF61059A0829"
+			rewards: [
+				{ count: 32, id: "58C0D1B44E6713A0", item: { count: 1, id: "create:brass_ingot" }, type: "item" }
+				{ count: 4, id: "589CE8D847973A00", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
+				{ id: "1E7A8CABC7FB8C59", type: "xp", xp: 500 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [{ id: "3123722499F55433", type: "checkmark" }]
+			x: 15.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["68225F3E145F7AC3"]
+			id: "08CDBA21BAE4EE61"
+			rewards: [
+				{ id: "2E831763A76983BB", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "5E0DAC029AC4ECC2", item: { count: 1, id: "kubejs:stillage_bucket" }, type: "item" }]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["08CDBA21BAE4EE61"]
+			id: "30C348CEF300488C"
+			rewards: [
+				{ id: "1258B81FEAFB5E6D", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "31DEFCC5F551EF27", item: { count: 1, id: "mekanism:bio_fuel" }, type: "item" }]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["241BCA8408933FE0"]
+			id: "4912060C5C773940"
+			rewards: [
+				{ id: "579130FB5D9197A8", type: "xp", xp: 20 }
+			]
+			size: 1.75d
+			tasks: [{ id: "5050D0007AE4152D", item: { count: 1, id: "kubejs:fusel_oil_bucket" }, type: "item" }]
+			x: 2.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4912060C5C773940"]
+			id: "1BE8DF7A8ABE612A"
+			rewards: [
+				{ id: "6567A2060CF65B4B", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "489871F0845C9744", item: { count: 1, id: "kubejs:machine_grease" }, type: "item" }]
+			x: 4.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["1BE8DF7A8ABE612A"]
+			id: "5E80A528BD41E701"
+			rewards: [
+				{ id: "742787E0CBE1AC82", type: "xp", xp: 75 }
+			]
+			size: 1.25d
+			tasks: [{ id: "233A384BB6832D96", item: { count: 1, id: "aeronautics:propeller_bearing" }, type: "item" }]
+			x: 6.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["4912060C5C773940"]
+			id: "16C7E489639E9976"
+			rewards: [
+				{ id: "46FC89CFA4CCF46B", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "67DA71D248916151", item: { count: 1, id: "kubejs:synthetic_rubber" }, type: "item" }]
+			x: 4.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["4912060C5C773940"]
+			id: "27AE683A1BAEE1EE"
+			rewards: [
+				{ id: "292DDC6AC199D8FD", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "1D4B1E811F5E03AE", item: { count: 1, id: "immersiveengineering:phenolic_resin_bucket" }, type: "item" }]
+			x: 4.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["4912060C5C773940"]
+			id: "16937C98DAD247DF"
+			rewards: [
+				{ id: "766F65FF321BD92E", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "1DF060A0F4293FFF", item: { count: 1, id: "aeronautics:white_envelope" }, type: "item" }]
+			x: 6.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["241BCA8408933FE0"]
+			id: "087003BA1BD01E0D"
+			rewards: [
+				{ id: "3ACE31C47967EB33", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "1CCE3EB6F31F27EE", item: { count: 1, id: "kubejs:rectified_spirit_bucket" }, type: "item" }]
+			x: 8.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["087003BA1BD01E0D"]
+			id: "043C3E8083C39A58"
+			rewards: [
+				{ id: "43F3DFE6E8EFDCAC", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{ id: "470E05D7A905F560", item: { count: 1, id: "kubejs:pure_spirit_bucket" }, type: "item" }]
+			x: 10.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["043C3E8083C39A58"]
+			id: "57FB24E6F62527E4"
+			rewards: [
+				{ id: "6C36F7C6FCAC905E", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "01D88A79D91CAF61", item: { count: 1, id: "kubejs:pure_silicon" }, type: "item" }]
+			x: 12.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["57FB24E6F62527E4"]
+			id: "290EAE20536AAA02"
+			rewards: [
+				{ id: "74877AF743739838", type: "xp", xp: 75 }
+			]
+			size: 1.25d
+			tasks: [{ id: "0B00ECD5E84BA189", item: { count: 1, id: "ae2:printed_silicon" }, type: "item" }]
+			x: 14.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["043C3E8083C39A58"]
+			icon: { id: "mekanism:hdpe_pellet" }
+			id: "2FAA4921FE2EB4E5"
+			rewards: [
+				{ id: "1D0BCF2597325901", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "23B915EDC293A166", type: "checkmark" }]
+			x: 12.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["043C3E8083C39A58"]
+			id: "7A6D0F227264F371"
+			rewards: [
+				{ id: "73DCA05F7BAAB91E", type: "xp", xp: 200 }
+			]
+			size: 1.75d
+			tasks: [{ id: "77E04C8125E010E2", item: { count: 1, id: "kubejs:atm_tincture_bucket" }, type: "item" }]
+			x: 12.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7A6D0F227264F371"]
+			id: "5ECD69B75802EFAC"
+			rewards: [
+				{ id: "6CF89AF81C1C40A6", type: "xp", xp: 200 }
+			]
+			size: 1.75d
+			tasks: [{ id: "4E0E10774BBAAF7C", item: { count: 1, id: "kubejs:vibranium_tincture_bucket" }, type: "item" }]
+			x: 14.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["5ECD69B75802EFAC"]
+			id: "583B4587E57CA178"
+			rewards: [
+				{ id: "070AC77893B53C2B", type: "xp", xp: 200 }
+			]
+			size: 1.75d
+			tasks: [{ id: "1D5EE7B15F0530EB", item: { count: 1, id: "kubejs:unobtainium_tincture_bucket" }, type: "item" }]
+			x: 16.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4A50366B97D5F4CE"]
+			icon: { id: "create_winery:bordeaux" }
+			id: "60CED02A63B44D98"
+			rewards: [
+				{ id: "1AA16BD3660082E9", type: "xp", xp: 200 }
+			]
+			size: 2.0d
+			tasks: [{ id: "44E50182AF7F54F9", item: { count: 1, id: "create_winery:merlot" }, type: "item" }
+				{ id: "3476958688B5AA40", item: { count: 1, id: "create_winery:cabernet_sauvignon" }, type: "item" }
+				{ id: "26D447F546A02816", item: { count: 1, id: "create_winery:pinot_noir" }, type: "item" }
+				{ id: "2642C129F4E156D6", item: { count: 1, id: "create_winery:bordeaux" }, type: "item" }
+				{ id: "4A353EB150E50374", item: { count: 1, id: "create_winery:zinfandel" }, type: "item" }
+				{ id: "15D27A680C6AC57F", item: { count: 1, id: "create_winery:chardonnay" }, type: "item" }
+				{ id: "4BB08EBDE5FAD6B4", item: { count: 1, id: "create_winery:riesling" }, type: "item" }
+				{ id: "5A5D1E8839ECB193", item: { count: 1, id: "create_winery:champaign" }, type: "item" }
+				{ id: "479A9DAD6B736261", item: { count: 1, id: "create_winery:rose" }, type: "item" }
+				{ id: "1A4441E983ED9369", item: { count: 1, id: "create_winery:cider" }, type: "item" }]
+			x: 11.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["18F8BF61059A0829" "583B4587E57CA178" "60CED02A63B44D98"]
+			id: "584C2298A7EC6092"
+			rewards: [
+				{ id: "6208379566BE2E78", type: "xp", xp: 2000 }
+			]
+			shape: "gear"
+			size: 3.5d
+			tasks: [{ id: "524CE2123C17A8ED", item: { count: 1, id: "kubejs:all_booze_flask" }, type: "item" }]
+			x: 19.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["2293F3CACE41A2DE"]
+			icon: { id: "alcohol_industry:beer" }
+			id: "5ECBBB5208CB665E"
+			rewards: [
+				{ id: "007C14D6DF5B5B79", type: "xp", xp: 20 }
+			]
+			size: 1.75d
+			tasks: [{ id: "32132F4EF031B0B5", type: "checkmark" }]
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["5ECBBB5208CB665E" "08CDBA21BAE4EE61"]
+			id: "31A5FDE518F31EF4"
+			rewards: [
+				{ count: 16, id: "09D17AAEE97A776D", item: { count: 1, id: "minecraft:carrot" }, type: "item" }
+				{ count: 16, id: "2E62F7B4EBC0303C", item: { count: 1, id: "minecraft:beetroot" }, type: "item" }
+				{ id: "3EC72EC2FB698BE6", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "533E349783B35D6A", item: { count: 1, id: "kubejs:brine" }, type: "item" }]
+			x: 2.0d
+			y: 16.0d
+		}
+	]
+}

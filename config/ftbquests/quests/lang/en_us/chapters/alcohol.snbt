@@ -1,0 +1,272 @@
+{
+	quest.2293F3CACE41A2DE.title: "&6Welcome to the Distillery&r"
+	quest.2293F3CACE41A2DE.quest_subtitle: "Two mods, one rule: &apour first, build second&r."
+	quest.2293F3CACE41A2DE.quest_desc: [
+		"&6Alcohol Industry&r makes drinks as fluids you can pipe into production."
+		"&5Winery&r grows grapes and bottles wine."
+		""
+		"No &bVodka&r, no &6Precision Mechanism&r. No &6Rum&r, no &7Sturdy Sheet&r."
+	]
+	quest.05E5AA6F50C54E95.title: "&bGlass Tube&r"
+	quest.05E5AA6F50C54E95.quest_subtitle: "The heart of the boiler."
+	quest.05E5AA6F50C54E95.quest_desc: [
+		"&e6 glass&r in two columns make &e2 tubes&r. The boiler needs both."
+	]
+	quest.526326E348C9FF13.title: "&cTemperature Controller&r"
+	quest.526326E348C9FF13.quest_subtitle: "Brew, don't burn."
+	quest.526326E348C9FF13.quest_desc: [
+		"Blaze powder in the middle, copper and redstone around it."
+		"The boiler needs &e3&r."
+	]
+	quest.1E42FF638362C2E5.title: "&6Alcohol Boiler&r"
+	quest.1E42FF638362C2E5.quest_subtitle: "Turns the base into a drink."
+	quest.1E42FF638362C2E5.quest_desc: [
+		"Place it &cabove a lit Blaze Burner&r. Regular heat is enough."
+		"Pipe the base into its input tank, put the ingredients inside and pipe the result out."
+		""
+		"Engineer's Goggles show tanks and heat."
+	]
+	quest.68225F3E145F7AC3.title: "&eAlcohol Base&r"
+	quest.68225F3E145F7AC3.quest_subtitle: "The starting point for beer and spirits."
+	quest.68225F3E145F7AC3.quest_desc: [
+		"&6Heated Mixer&r: 1000 mB water, 5 sugar, 2 sweet berries, 1 fermented spider eye."
+		"You get &e750 mB&r of base and &e250 mB of stillage&r. The boiler needs &e1000 mB&r. Pump the stillage out or the mixer stops."
+	]
+	quest.35F5E789A760099A.title: "&bVodka&r"
+	quest.35F5E789A760099A.quest_subtitle: "Needed for Precision Mechanisms."
+	quest.35F5E789A760099A.quest_desc: [
+		"Boiler: &e1000 mB base&r + potato and sugar."
+		"Bottle it with a Spout, &e250 mB&r per glass bottle."
+	]
+	quest.53E6DFDFD2DE94FB.title: "&6Whiskey&r"
+	quest.53E6DFDFD2DE94FB.quest_subtitle: "Strong: fuel and ethanol."
+	quest.53E6DFDFD2DE94FB.quest_desc: [
+		"Boiler: &e1000 mB base&r + wheat flour and sugar."
+		"Bottle it with a Spout, &e250 mB&r per glass bottle."
+	]
+	quest.0F40761CC747261C.title: "&6Rum&r"
+	quest.0F40761CC747261C.quest_subtitle: "Needed for Sturdy Sheets."
+	quest.0F40761CC747261C.quest_desc: [
+		"Boiler: &e1000 mB base&r + sugar cane."
+		"Bottle it with a Spout, &e250 mB&r per glass bottle."
+	]
+	quest.0D8B2D45249DD105.title: "&aTequila&r"
+	quest.0D8B2D45249DD105.quest_subtitle: "Strong: fuel and ethanol."
+	quest.0D8B2D45249DD105.quest_desc: [
+		"Boiler: &e1000 mB base&r + sugar cane and sugar."
+		"Bottle it with a Spout, &e250 mB&r per glass bottle."
+	]
+	quest.0CD68CD10943096D.title: "&eBeer&r"
+	quest.0CD68CD10943096D.quest_subtitle: "Weak: ethanol only."
+	quest.0CD68CD10943096D.quest_desc: [
+		"Boiler: &e1000 mB base&r + wheat flour and wheat seeds."
+		"Bottle it with a Spout, &e250 mB&r per glass bottle."
+	]
+	quest.6A3F00A51319403F.title: "&aJuice Press&r"
+	quest.6A3F00A51319403F.quest_subtitle: "One apple, 250 mB of juice."
+	quest.6A3F00A51319403F.quest_desc: [
+		"Crafted from a &6Mechanical Press&r, a tank and planks."
+		"It needs no rotation: insert apples and pipe the juice out."
+	]
+	quest.1B9B8D161DA998E5.title: "&6Fermentation Barrel&r"
+	quest.1B9B8D161DA998E5.quest_subtitle: "Let time do the work."
+	quest.1B9B8D161DA998E5.quest_desc: [
+		"Holds &e4000 mB&r, needs at least &e100 mB&r."
+		"Juice ferments in &e2 minutes&r, then turns into apple wine in &e5 more&r."
+	]
+	quest.07911B3ECE68F7AE.title: "&6Fermented Apple Juice&r"
+	quest.07911B3ECE68F7AE.quest_subtitle: "Cider or wine? Decide now."
+	quest.07911B3ECE68F7AE.quest_desc: [
+		"Pipe it out in time or it matures into wine."
+	]
+	quest.013BCB51A7579D23.title: "&cApple Wine&r"
+	quest.013BCB51A7579D23.quest_subtitle: "Just wait."
+	quest.013BCB51A7579D23.quest_desc: [
+		"Leave the juice in the barrel, then bottle it."
+	]
+	quest.6D5CE42E38740D2B.title: "&eCider&r"
+	quest.6D5CE42E38740D2B.quest_subtitle: "A second pass through the boiler."
+	quest.6D5CE42E38740D2B.quest_desc: [
+		"Boiler: &e1000 mB fermented juice&r + an apple."
+	]
+	quest.1B807A3815022F88.title: "&5Grapes&r"
+	quest.1B807A3815022F88.quest_subtitle: "Look in plains and forests."
+	quest.1B807A3815022F88.quest_desc: [
+		"&eRight-click&r a mature bush to harvest it."
+	]
+	task.3F00B169901EA8F5.title: "&5Grapes&r"
+	quest.26FACC37AEA57FBC.title: "&5Grape Pomace&r"
+	quest.26FACC37AEA57FBC.quest_subtitle: "Raw material for the cellar."
+	quest.26FACC37AEA57FBC.quest_desc: [
+		"&6Press over a Basin&r: 3 grapes make 1 pomace."
+		"Hand crafting costs more: 5 grapes."
+	]
+	task.12B75E8EC96F6A7C.title: "&5Grape Pomace&r"
+	quest.5378CEF150EF561F.title: "&6Wine Cellar&r"
+	quest.5378CEF150EF561F.quest_subtitle: "Pomace in, bottle out."
+	quest.5378CEF150EF561F.quest_desc: [
+		"Maturing takes &e30 seconds&r."
+		"The variety is &drandom&r within its colour. Hoppers can feed it."
+	]
+	quest.6201C8A0CE28FF3F.title: "&4Red Wine&r"
+	quest.6201C8A0CE28FF3F.quest_subtitle: "Any red variety."
+	quest.6201C8A0CE28FF3F.quest_desc: [
+		"Made from &4red&r pomace."
+	]
+	task.2DEA0A02D8B155B8.title: "&4Red Wine&r"
+	quest.738F8BF1AE92A3FC.title: "&fWhite Wine&r"
+	quest.738F8BF1AE92A3FC.quest_subtitle: "Any white variety."
+	quest.738F8BF1AE92A3FC.quest_desc: [
+		"Made from &fwhite&r pomace."
+	]
+	task.74971968C2818366.title: "&fWhite Wine&r"
+	quest.4A50366B97D5F4CE.title: "&dRosé&r"
+	quest.4A50366B97D5F4CE.quest_subtitle: "A blend of both."
+	quest.4A50366B97D5F4CE.quest_desc: [
+		"Put &4red&r and &fwhite&r pomace into the cellar together."
+	]
+	quest.4129F44D5B950212.title: "&6Precision Mechanism&r"
+	quest.4129F44D5B950212.quest_subtitle: "Gears get a vodka rinse."
+	quest.4129F44D5B950212.quest_desc: [
+		"The line now has a &bVodka Spout&r."
+		"Order: cogwheel, large cogwheel, iron nugget, &e50 mB vodka&r. &e5 loops&r, &e250 mB&r total."
+	]
+	quest.2B5D3F323E6E3204.title: "&7Sturdy Sheet&r"
+	quest.2B5D3F323E6E3204.quest_subtitle: "Tempered with rum."
+	quest.2B5D3F323E6E3204.quest_desc: [
+		"Obsidian dust: &6500 mB lava&r, then &e100 mB rum&r, then two presses."
+	]
+	quest.241BCA8408933FE0.title: "&aEthanol&r"
+	quest.241BCA8408933FE0.quest_subtitle: "Booze becomes energy."
+	quest.241BCA8408933FE0.quest_desc: [
+		"A &6heated Mixer&r turns drinks into Immersive Engineering ethanol:"
+		"1000 mB spirit = &e500 mB&r and 50 mB fusel oil"
+		"1000 mB beer, cider or apple wine = &e200 mB&r"
+		"1 bottle of Winery wine = &e100 mB&r"
+	]
+	quest.2AD030F1000DBFE7.title: "&cTipsy Blaze&r"
+	quest.2AD030F1000DBFE7.quest_subtitle: "The burner drinks too."
+	quest.2AD030F1000DBFE7.quest_desc: [
+		"Use a &eStraw&r on a Blaze Burner, then pipe in vodka, whiskey, rum or tequila."
+	]
+	quest.18F8BF61059A0829.title: "&d&lMaster Distiller&r"
+	quest.18F8BF61059A0829.quest_subtitle: "The line runs, the cellar is full."
+	quest.18F8BF61059A0829.quest_desc: [
+		"Check it off and claim your reward."
+	]
+	quest.08CDBA21BAE4EE61.title: "&6Stillage&r"
+	quest.08CDBA21BAE4EE61.quest_subtitle: "Waste not."
+	quest.08CDBA21BAE4EE61.quest_desc: [
+		"Every batch of base leaves &e250 mB&r."
+		"500 mB in a Mixer make &e3 bone meal&r."
+	]
+	quest.30C348CEF300488C.title: "&aBio Fuel&r"
+	quest.30C348CEF300488C.quest_subtitle: "Stillage to fuel."
+	quest.30C348CEF300488C.quest_desc: [
+		"&6Heated Mixer&r: 500 mB stillage and wheat seeds."
+	]
+	quest.4912060C5C773940.title: "&eFusel Oil&r"
+	quest.4912060C5C773940.quest_subtitle: "A by-product of distilling."
+	quest.4912060C5C773940.quest_desc: [
+		"Comes from distilling spirits into ethanol and from rectification."
+		"Separate fluids with filtered &6Smart Pipes&r."
+	]
+	quest.1BE8DF7A8ABE612A.title: "&6Machine Grease&r"
+	quest.1BE8DF7A8ABE612A.quest_subtitle: "Keeps things spinning."
+	quest.1BE8DF7A8ABE612A.quest_desc: [
+		"Mixer: &e250 mB fusel oil&r and a slimeball."
+	]
+	quest.5E80A528BD41E701.title: "&bPropeller Bearing&r"
+	quest.5E80A528BD41E701.quest_subtitle: "No grease, no flight."
+	quest.5E80A528BD41E701.quest_desc: [
+		"The recipe now needs &etwo Machine Grease&r."
+	]
+	quest.16C7E489639E9976.title: "&8Synthetic Rubber&r"
+	quest.16C7E489639E9976.quest_subtitle: "Cheap belts."
+	quest.16C7E489639E9976.quest_desc: [
+		"&6Heated Mixer&r: 250 mB oil and 2 dried kelp."
+		"3 rubber make &e4 belts&r."
+	]
+	quest.27AE683A1BAEE1EE.title: "&6Phenolic Resin&r"
+	quest.27AE683A1BAEE1EE.quest_subtitle: "On the way to plastic."
+	quest.27AE683A1BAEE1EE.quest_desc: [
+		"&6Heated Mixer&r: 500 mB oil into 250 mB resin, used for Duroplast."
+	]
+	quest.16937C98DAD247DF.title: "&fLacquered Envelope&r"
+	quest.16937C98DAD247DF.quest_subtitle: "Twice the yield."
+	quest.16937C98DAD247DF.quest_desc: [
+		"Spout &e50 mB fusel oil&r onto white wool for &e4 envelopes&r."
+	]
+	quest.087003BA1BD01E0D.title: "&fRectified Spirit&r"
+	quest.087003BA1BD01E0D.quest_subtitle: "First pass."
+	quest.087003BA1BD01E0D.quest_desc: [
+		"&6Heated Mixer&r: 1000 mB spirit and charcoal."
+		"Set a Basin filter, or without charcoal it makes ethanol."
+	]
+	quest.043C3E8083C39A58.title: "&bPure Spirit&r"
+	quest.043C3E8083C39A58.quest_subtitle: "Second pass."
+	quest.043C3E8083C39A58.quest_desc: [
+		"&cSuperheated&r Mixer: 500 mB rectified spirit make &e250 mB&r."
+	]
+	quest.57FB24E6F62527E4.title: "&bPure Silicon&r"
+	quest.57FB24E6F62527E4.quest_subtitle: "Purity matters."
+	quest.57FB24E6F62527E4.quest_desc: [
+		"Mixer: &e8 silicon&r and 100 mB pure spirit."
+	]
+	quest.290EAE20536AAA02.title: "&bPrinted Silicon&r"
+	quest.290EAE20536AAA02.quest_subtitle: "Pure silicon only."
+	quest.290EAE20536AAA02.quest_desc: [
+		"AE2 Inscriber with a Silicon or Universal Press."
+	]
+	quest.2FAA4921FE2EB4E5.title: "&aEthene from Spirit&r"
+	quest.2FAA4921FE2EB4E5.quest_subtitle: "Chemistry for Mekanism."
+	quest.2FAA4921FE2EB4E5.quest_desc: [
+		"&6Heated Mixer&r: 250 mB pure spirit make &e500 mB ethene&r."
+		"A Rotary Condensentrator turns it into gas."
+	]
+	quest.7A6D0F227264F371.title: "&dAllthemodium Tincture&r"
+	quest.7A6D0F227264F371.quest_subtitle: "Steeped in metal."
+	quest.7A6D0F227264F371.quest_desc: [
+		"&cSuperheated&r Mixer: 1000 mB pure spirit and &e4 ingots&r."
+	]
+	quest.5ECD69B75802EFAC.title: "&dVibranium Tincture&r"
+	quest.5ECD69B75802EFAC.quest_subtitle: "Steeped in metal."
+	quest.5ECD69B75802EFAC.quest_desc: [
+		"&cSuperheated&r Mixer: 1000 mB Allthemodium tincture and &e4 ingots&r."
+	]
+	quest.583B4587E57CA178.title: "&dUnobtainium Tincture&r"
+	quest.583B4587E57CA178.quest_subtitle: "Steeped in metal."
+	quest.583B4587E57CA178.quest_desc: [
+		"&cSuperheated&r Mixer: 1000 mB Vibranium tincture and &e4 ingots&r."
+	]
+	quest.60CED02A63B44D98.title: "&4Full Collection&r"
+	quest.60CED02A63B44D98.quest_subtitle: "All ten cellar drinks."
+	quest.60CED02A63B44D98.quest_desc: [
+		"Varieties are random, so build several cellars."
+	]
+	quest.584C2298A7EC6092.title: "&d&lAllthebooze Flask&r"
+	quest.584C2298A7EC6092.quest_subtitle: "One sip instead of a thousand."
+	quest.584C2298A7EC6092.quest_desc: [
+		"&6Mechanical Crafters&r: all 17 drinks and a bucket of Unobtainium tincture."
+		""
+		"Never runs out. For &e10 minutes&r: Haste II, Resistance, extra health, luck and reach."
+		"10 minute cooldown."
+		"Counts as three drinks."
+	]
+	quest.5ECBBB5208CB665E.title: "&cKnow Your Limit&r"
+	quest.5ECBBB5208CB665E.quest_subtitle: "It adds up."
+	quest.5ECBBB5208CB665E.quest_desc: [
+		"Each drink is +1, and &e2 minutes&r take 1 away."
+		"&e1-3&r: tipsy."
+		"&e4-5&r: nausea and slowness."
+		"&e6-7&r: plus weakness and darkness."
+		"&e8+&r: blackout, then a 5 minute hangover."
+		"The Flask counts as three."
+	]
+	quest.31A5FDE518F31EF4.title: "&aPickle Brine&r"
+	quest.31A5FDE518F31EF4.quest_subtitle: "The morning after."
+	quest.31A5FDE518F31EF4.quest_desc: [
+		"Mixer: &e250 mB stillage&r, a carrot and a beetroot make &e2&r."
+		"Clears drunkenness and hangover."
+	]
+}
