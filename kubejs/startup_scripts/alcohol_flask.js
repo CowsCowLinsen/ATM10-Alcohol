@@ -13,9 +13,31 @@ StartupEvents.registry('mob_effect', event => {
 })
 
 StartupEvents.registry('item', event => {
-  const bottles = { atm_tincture: 0xd9a514, vibranium_tincture: 0x26c9a8, unobtainium_tincture: 0xd152e3 }
-  Object.entries(bottles).forEach(([name, color]) => {
-    event.create(`${name}_bottle`).texture('minecraft:item/honey_bottle').color(color).maxStackSize(16)
+  // Настойки пьются: эффект на 5 минут, в опьянении считаются за два напитка
+  const bottles = {
+    atm_tincture: [0xd9a514, [['minecraft:haste', 0]]],
+    vibranium_tincture: [0x26c9a8, [['minecraft:resistance', 0], ['minecraft:speed', 0]]],
+    unobtainium_tincture: [0xd152e3, [['minecraft:health_boost', 0], ['minecraft:luck', 0]]]
+  }
+  Object.entries(bottles).forEach(([name, data]) => {
+    const color = data[0]
+    const buffs = data[1]
+    event.create(`${name}_bottle`)
+      .texture('minecraft:item/honey_bottle')
+      .color(color)
+      .maxStackSize(16)
+      .useAnimation('drink')
+      .useDuration((stack, entity) => 32)
+      .use((level, player, hand) => true)
+      .finishUsing((stack, level, entity) => {
+        if (!level.isClientSide() && entity.isPlayer()) {
+          buffs.forEach(buff => entity.potionEffects.add(buff[0], 6000, buff[1]))
+          entity.persistentData.putDouble('alc_level', entity.persistentData.getDouble('alc_level') + 2)
+          entity.give('minecraft:glass_bottle')
+        }
+        stack.shrink(1)
+        return stack
+      })
   })
 
   const TIME = 12000 // 10 минут: и эффекты, и перезарядка

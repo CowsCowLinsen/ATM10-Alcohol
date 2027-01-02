@@ -275,18 +275,21 @@
 	quest.7A6D0F227264F371.quest_desc: [
 		"&cSuperheated&r Mixer: 1000 mB pure spirit and &e4 ingots&r."
 		"Bottle it with a Spout, &e250 mB&r each."
+		"Drink: &eHaste&r for 5 minutes."
 	]
 	quest.5ECD69B75802EFAC.title: "&dVibranium Tincture&r"
 	quest.5ECD69B75802EFAC.quest_subtitle: "Steeped in metal."
 	quest.5ECD69B75802EFAC.quest_desc: [
 		"&cSuperheated&r Mixer: 1000 mB Allthemodium tincture and &e4 ingots&r."
 		"Bottle it with a Spout, &e250 mB&r each."
+		"Drink: &eResistance and Speed&r for 5 minutes."
 	]
 	quest.583B4587E57CA178.title: "&dUnobtainium Tincture&r"
 	quest.583B4587E57CA178.quest_subtitle: "Steeped in metal."
 	quest.583B4587E57CA178.quest_desc: [
 		"&cSuperheated&r Mixer: 1000 mB Vibranium tincture and &e4 ingots&r."
 		"Bottle it with a Spout, &e250 mB&r each."
+		"Drink: &eextra health and luck&r for 5 minutes."
 	]
 	quest.60CED02A63B44D98.title: "&4Full Collection&r"
 	quest.60CED02A63B44D98.quest_subtitle: "All ten cellar drinks."
@@ -313,6 +316,7 @@
 		"&e6-7&r: plus weakness and darkness."
 		"&e8+&r: blackout, then a 5 minute hangover."
 		"The Flask counts as three."
+		"A tincture counts as two."
 		""
 		"&7&oThe factory runs all night. You do not have to.&r"
 	]
