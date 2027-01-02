@@ -13,10 +13,14 @@ StartupEvents.registry('mob_effect', event => {
 })
 
 StartupEvents.registry('item', event => {
+  const bottles = { atm_tincture: 0xd9a514, vibranium_tincture: 0x26c9a8, unobtainium_tincture: 0xd152e3 }
+  Object.entries(bottles).forEach(([name, color]) => {
+    event.create(`${name}_bottle`).texture('minecraft:item/honey_bottle').color(color).maxStackSize(16)
+  })
+
   const TIME = 12000 // 10 минут: и эффекты, и перезарядка
   event.create('all_booze_flask')
-    .texture('minecraft:item/experience_bottle')
-    .color(0xd152e3)
+    .texture('mekanism:item/canteen')
     .unstackable()
     .rarity('epic')
     .glow(true)

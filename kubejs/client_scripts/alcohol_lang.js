@@ -1,6 +1,7 @@
 const ALCOHOL_NAMES = {
   fluids: {
     stillage: ['Барда', 'Stillage'],
+    grappa: ['Граппа', 'Grappa'],
     fusel_oil: ['Сивушное масло', 'Fusel Oil'],
     rectified_spirit: ['Спирт-ректификат', 'Rectified Spirit'],
     pure_spirit: ['Чистый спирт', 'Pure Spirit'],
@@ -10,9 +11,13 @@ const ALCOHOL_NAMES = {
   },
   items: {
     machine_grease: ['Машинная смазка', 'Machine Grease'],
+    grappa_bottle: ['Бутылка граппы', 'Bottle of Grappa'],
     synthetic_rubber: ['Синтетический каучук', 'Synthetic Rubber'],
     pure_silicon: ['Чистый кремний', 'Pure Silicon'],
     all_booze_flask: ['Всефляга', 'Allthebooze Flask'],
+    atm_tincture_bottle: ['Бутылка настойки на всемодии', 'Bottle of Allthemodium Tincture'],
+    vibranium_tincture_bottle: ['Бутылка настойки на вибрании', 'Bottle of Vibranium Tincture'],
+    unobtainium_tincture_bottle: ['Бутылка настойки на анобтании', 'Bottle of Unobtainium Tincture'],
     brine: ['Рассол', 'Pickle Brine']
   }
 }

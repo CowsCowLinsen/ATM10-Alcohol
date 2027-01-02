@@ -16,7 +16,7 @@ ServerEvents.recipes(event => {
   const sugar = item('minecraft:sugar')
   mix('alcohol_base',
     [fluid('minecraft:water', 1000), sugar, sugar, sugar, sugar, sugar,
-      item('minecraft:sweet_berries'), item('minecraft:sweet_berries'), item('minecraft:fermented_spider_eye')],
+      item('minecraft:sweet_berries'), item('minecraft:sweet_berries'), item('minecraft:brown_mushroom')],
     [out('alcohol_industry:alcohol_base_fluid', 750), out('kubejs:stillage', 250)], 'heated')
   mix('stillage_bone_meal', [fluid('kubejs:stillage', 500)], [stack('minecraft:bone_meal', 3)])
   mix('stillage_bio_fuel', [fluid('kubejs:stillage', 500), item('minecraft:wheat_seeds')], [stack('mekanism:bio_fuel', 2)], 'heated')
@@ -47,7 +47,9 @@ ServerEvents.recipes(event => {
 
   // Чистый кремний для плат AE2
   mix('pure_silicon',
-    [fluid('kubejs:pure_spirit', 100)].concat(Array(8).fill(item('ae2:silicon'))),
+    [fluid('kubejs:pure_spirit', 100),
+      item('ae2:silicon'), item('ae2:silicon'), item('ae2:silicon'), item('ae2:silicon'),
+      item('ae2:silicon'), item('ae2:silicon'), item('ae2:silicon'), item('ae2:silicon')],
     [stack('kubejs:pure_silicon', 8)])
   event.remove({ output: 'ae2:printed_silicon' })
   event.custom({

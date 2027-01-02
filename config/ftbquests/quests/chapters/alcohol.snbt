@@ -473,7 +473,7 @@
 				{ id: "73DCA05F7BAAB91E", type: "xp", xp: 200 }
 			]
 			size: 1.75d
-			tasks: [{ id: "77E04C8125E010E2", item: { count: 1, id: "kubejs:atm_tincture_bucket" }, type: "item" }]
+			tasks: [{ id: "77E04C8125E010E2", item: { count: 1, id: "kubejs:atm_tincture_bottle" }, type: "item" }]
 			x: 12.5d
 			y: 12.0d
 		}
@@ -484,7 +484,7 @@
 				{ id: "6CF89AF81C1C40A6", type: "xp", xp: 200 }
 			]
 			size: 1.75d
-			tasks: [{ id: "4E0E10774BBAAF7C", item: { count: 1, id: "kubejs:vibranium_tincture_bucket" }, type: "item" }]
+			tasks: [{ id: "4E0E10774BBAAF7C", item: { count: 1, id: "kubejs:vibranium_tincture_bottle" }, type: "item" }]
 			x: 14.5d
 			y: 12.0d
 		}
@@ -495,7 +495,7 @@
 				{ id: "070AC77893B53C2B", type: "xp", xp: 200 }
 			]
 			size: 1.75d
-			tasks: [{ id: "1D5EE7B15F0530EB", item: { count: 1, id: "kubejs:unobtainium_tincture_bucket" }, type: "item" }]
+			tasks: [{ id: "1D5EE7B15F0530EB", item: { count: 1, id: "kubejs:unobtainium_tincture_bottle" }, type: "item" }]
 			x: 16.5d
 			y: 12.0d
 		}
@@ -556,6 +556,235 @@
 			tasks: [{ id: "533E349783B35D6A", item: { count: 1, id: "kubejs:brine" }, type: "item" }]
 			x: 2.0d
 			y: 16.0d
+		}
+		{
+			dependencies: ["2293F3CACE41A2DE"]
+			icon: { id: "create:goggles" }
+			id: "52B95FDD956353D0"
+			rewards: [
+				{ id: "6259534F0A9D36E5", type: "xp", xp: 20 }
+			]
+			shape: "square"
+			size: 1.25d
+			tasks: [{ id: "30FA241F94B4F6DD", type: "checkmark" }]
+			x: 2.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["52B95FDD956353D0"]
+			icon: { id: "create:goggles" }
+			id: "0167B5EBD8CAC205"
+			rewards: [
+				{ id: "046706DC203B3299", type: "xp", xp: 20 }
+			]
+			shape: "square"
+			size: 1.25d
+			tasks: [{ id: "230C73570A582901", type: "checkmark" }]
+			x: 4.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["0167B5EBD8CAC205"]
+			icon: { id: "create:goggles" }
+			id: "6AA680409F3CF5F5"
+			rewards: [
+				{ id: "3F9BF24CCD6573F3", type: "xp", xp: 20 }
+			]
+			shape: "square"
+			size: 1.25d
+			tasks: [{ id: "0001A1C51588FF4F", type: "checkmark" }]
+			x: 6.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["6AA680409F3CF5F5"]
+			icon: { id: "create:goggles" }
+			id: "3ACDCDB07AC94AD4"
+			rewards: [
+				{ id: "1CB8B0212635D7AF", type: "xp", xp: 20 }
+			]
+			shape: "square"
+			size: 1.25d
+			tasks: [{ id: "6DBC9C8884A0FAD3", type: "checkmark" }]
+			x: 8.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["3ACDCDB07AC94AD4"]
+			icon: { id: "create:goggles" }
+			id: "12FA6EA3D891F87E"
+			rewards: [
+				{ id: "4FADDB7D87D88D31", type: "xp", xp: 20 }
+			]
+			shape: "square"
+			size: 1.25d
+			tasks: [{ id: "667E461731D3F065", type: "checkmark" }]
+			x: 10.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["12FA6EA3D891F87E"]
+			icon: { id: "create:goggles" }
+			id: "6ED7982C09C10428"
+			rewards: [
+				{ id: "65627DA832155B26", type: "xp", xp: 20 }
+			]
+			shape: "square"
+			size: 1.25d
+			tasks: [{ id: "6C273E538B3DC98D", type: "checkmark" }]
+			x: 12.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["6ED7982C09C10428"]
+			icon: { id: "create:goggles" }
+			id: "52DDA385F415C738"
+			rewards: [
+				{ id: "62B498035913B62F", type: "xp", xp: 20 }
+			]
+			shape: "square"
+			size: 1.25d
+			tasks: [{ id: "269FDC034EBD2E05", type: "checkmark" }]
+			x: 14.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["241BCA8408933FE0"]
+			icon: { id: "immersiveengineering:ethanol_bucket" }
+			id: "5B926B851ACD5152"
+			rewards: [
+				{ id: "06BD28DC3E011AB0", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "0F05D8D4CDFDE6BC", type: "checkmark" }]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["26FACC37AEA57FBC"]
+			id: "7CE1D22680C86C35"
+			rewards: [
+				{ id: "3EB1DDC0DFE4195A", type: "xp", xp: 50 }
+			]
+			size: 1.25d
+			tasks: [{ id: "0F0F1731FE61FB48", item: { count: 1, id: "kubejs:grappa_bottle" }, type: "item" }]
+			x: 2.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["26FACC37AEA57FBC"]
+			icon: { id: "create:mechanical_press" }
+			id: "0EBFF5F242DB0563"
+			rewards: [
+				{ id: "431336B16D3B364A", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "0E522AAED23DD7A6", item: { count: 1, id: "immersiveengineering:plantoil_bucket" }, type: "item" }]
+			x: 4.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["26FACC37AEA57FBC"]
+			icon: { id: "mekanism:bio_fuel" }
+			id: "1955F2A57FB900A2"
+			rewards: [
+				{ id: "3BB74A3E44FE2D8D", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "6DF0B90337C081DA", type: "checkmark" }]
+			x: 0.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["1E42FF638362C2E5"]
+			id: "0E991A2C47AE21C1"
+			rewards: [
+				{ id: "23CA783EDF8A9655", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "44A387C8568B4A76", item: { count: 1, id: "create:spout" }, type: "item" }]
+			x: 6.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0E991A2C47AE21C1"]
+			id: "6CE1AECEAD7316EA"
+			rewards: [
+				{ id: "0EFF264BD4370054", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "2B0C1E9C07D99CBF", item: { count: 1, id: "create:item_drain" }, type: "item" }]
+			x: 8.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5378CEF150EF561F"]
+			id: "35FF5735A955A7BC"
+			rewards: [
+				{ id: "28DB6E2886514D53", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "36FD889B3338CB81", item: { count: 1, id: "create:andesite_funnel" }, type: "item" }]
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4912060C5C773940"]
+			id: "44F2E166AF006403"
+			rewards: [
+				{ id: "107802BE039C8EFF", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "560562504194801F", item: { count: 1, id: "modern_industrialization:lubricant_bucket" }, type: "item" }]
+			x: 6.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["4912060C5C773940"]
+			id: "6DE901627FBAD85B"
+			rewards: [
+				{ id: "52F7C0F89A10CD69", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "78D84F5892799FC5", item: { count: 1, id: "pneumaticcraft:lubricant_bucket" }, type: "item" }]
+			x: 8.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["08CDBA21BAE4EE61"]
+			id: "59D7EDB0D8F8A03A"
+			rewards: [
+				{ id: "772B6DAC6C17B7E4", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "45C89C7D169E2F77", item: { count: 1, id: "farmersdelight:organic_compost" }, type: "item" }]
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4912060C5C773940"]
+			icon: { id: "createaddition:straw" }
+			id: "0392E4EE8D35499D"
+			rewards: [
+				{ id: "0468DCA7DC950E8A", type: "xp", xp: 20 }
+			]
+			size: 1.25d
+			tasks: [{ id: "155622584D466135", type: "checkmark" }]
+			x: 8.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["08CDBA21BAE4EE61"]
+			icon: { id: "create:goggles" }
+			id: "0C8BD062BDA95257"
+			rewards: [
+				{ id: "64120434E33154CA", type: "xp", xp: 20 }
+			]
+			shape: "square"
+			size: 1.25d
+			tasks: [{ id: "63A8986D4963A750", type: "checkmark" }]
+			x: 0.0d
+			y: 10.5d
 		}
 	]
 }
